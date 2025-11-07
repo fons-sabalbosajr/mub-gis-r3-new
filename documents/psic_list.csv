@@ -1,0 +1,183 @@
+﻿PSIC Code,Industry Category
+014,Animal Production
+014,Breeding Farm
+014,Cattle Farm
+014,Duck Raising
+014,Farm
+014,Livestock
+014,Piggery Farm
+014,Poultry Farm
+014,Quail Hog Farm
+014,Tilapia Hatchery
+032,Aquaculture
+05,Mining of coal and lignite
+06,Extraction of crude petroleum
+07100,Mining of iron ores
+0722,Gold ore mining
+0722,Platinum ore mining
+0722,Silver ore mining
+07291,Copper ore mining
+07292,Chromite ore mining
+07293,Manganese ore mining
+07294,Nickel ore mining
+08913,Pyrite mining
+08914,Rock phosphate mining
+10110,Slaughterhouse
+10110,Slaughtering and meat packaging
+10120,Production processing of meat
+1020,"Processing of fish, crustaceans and mollusks"
+10205,Processing of seaweeds
+1030,Processing of fruits and vegetables
+104,Manufacture of vegetable and animal oils
+105,Manufacture of dairy products
+106,Manufacture of grain mill
+10610,Rice milling
+10621,Cassava flour milling
+107,Manufacture of other food products
+1072,Sugar milling
+1072,Sugar refining
+10800,Feed milling
+10800,Manufacture of prepared animal feeds
+11,Manufacture of beverages
+12,Manufacture of tobacco products
+13,Manufacture of textiles
+14,Manufacture of bag
+14,Manufacture of wearing apparel
+15110,Tanning and dressing of leather
+1621,Manufacture of plywood
+1621,Manufacture of veneer sheets
+168,Mall
+17012,Pulp milling
+17013,Paper milling
+18110,Printing
+19100,Manufacture of coke oven products
+19200,Manufacture of petroleum products
+19900,Manufacture of other fuel products (biodesel)
+"20111, 20114",Manufacture of ethanol
+20112,Manufacture of industrial gases
+"20113, 20116, 20117, 20119",Manufacture of inorganic chemicals
+"20113, 20116, 20117, 20119",Manufacture of organic chemicals
+20115,Manufacture of alcohol
+20120,Manufacture of fertilizers
+2013,Manufacture of plastics
+20210,Manufacture of pesticides
+"2022, 20293",Manufacture of ink
+"2022, 20293",Manufacture of paints
+"2022, 20293",Manufacture of varnishes
+2023,Manufacture of soap and detergents
+20294,Manufacture of glues and adhesives
+20299,Manufacture of miscellaneous chemical products
+2030,Manufacture of man-made fibers
+21001,Manufacture of drugs and medicines
+2310,Manufacture of glass
+239,Manufacture of ceramics
+239,Manufacture of clay
+239,Sand Screening Plant
+23940,Batching Plant
+23940,Manufacture of cement
+2399,Manufacture of Nails
+"241, 2431",Manufacture of iron
+"241, 2431",Manufacture of steel
+24210,Manufacture of precious metals
+24220,Non-ferrous smelting and refining
+24230,"Non-ferrous rolling, drawing and extrusion mills"
+24240,Manufacture of pipe fittings of non-ferrious metal
+24290,Manufacture of basic precious and non-ferrous metal
+2431,Casting / foundry of iron and steel
+2432,Casting of non-ferrous metal casting
+25920,"Treatment, coating and machining of metals"
+261,Manufacure of electronic components
+2720,Manufacture of batteries and accumulators
+35100,Biomass
+35100,Coal
+35100,Electric Provider
+35100,Geothermal
+35100,Hydro
+35100,Natural Gas
+35100,Oil (Petroleum)
+35100,Power Generation
+35100,Power Transmission
+35200,Manufacture of gas
+35300,Air conditioning supply
+36000,Bulk Water Service Provider
+36000,Sewage Treatment Plant
+36000,Water collection
+36000,Water District
+36000,Water Supply
+36000,Water Treatment
+3700,Waste Water
+37000,Sewerage
+3811,Material Recovery Facility
+3811,Waste Management
+38210,Treatment and disposal of non-hazardous waste
+38220,Treatment and disposal of hazardous waste
+39000,Remediation activities and other waste management services
+"452, 454",Automotive Sales
+"452, 454",Car Services
+"452, 454",Carwash
+"452, 454",Showroom
+"47300, 4661",Gasoline Station
+"47300, 4661",Retailer of Fuel
+47750,Refilling Plant
+52104,Cold Storage
+55,Apartment
+55,Dormitories
+55,Hotel
+55,Lodging Inn
+55,Resort
+56,Bakeshop
+56,Fast Food
+56,Food Services
+56,Restaurant
+611,Telecommunication
+611,Transmission Line
+6121,Infrastructure Project
+681,Bank
+681,Central Terminal
+681,Commercial Building
+681,Construction Project
+681,Construction Supply
+681,Convenience Store
+681,Department Store
+681,Event's Place
+681,Garments and Printing Services
+681,Golf Course
+681,Helmet Manufacturing Plant
+681,Housing
+681,Industrial Park
+681,Junk Shop
+681,Land Development
+681,Leasing
+681,LPG Refilling Plant
+681,Office
+681,Real Estate
+681,Storage Facility
+681,Stone Crafting
+681,Subdivision
+681,Tank Disposal
+681,Tube Ice Manufacturing
+681,Vacation House
+681,Warehouse
+71200,Technical testing and analysis
+7210,Research and experimental development
+75,Veterinary
+822,Business Processing Outsourcing
+85,Academy
+85,School
+"86, 87",Clinic
+"86, 87",Dental Clinic
+"86, 87",Hospital
+"86, 87",Laboratory
+"86, 87",Medical Clinic
+"86, 87",Nursing Home
+86900,Blood Service Facility
+86900,Diagnostic Center
+86900,Dialysis Center
+86900,Medical Laboratory
+86900,Ultrasound Center
+9311,Gym
+96210,Washing and dry cleaning
+96300,Funeral
+96300,Memorial Park
+OC1,Market
+OC1,Public Market

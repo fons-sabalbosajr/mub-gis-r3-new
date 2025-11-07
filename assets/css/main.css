@@ -1,0 +1,179 @@
+/* for User lists */
+table#users-table .user-names {
+    text-indent: 20px
+}
+
+
+/* for Establishment General Information & Form Approval */
+
+.text-pending { color: #ffc107; }
+.text-approved, .messages.success { color: #3d9c3f; }
+.text-returned, .messages.error { color: #d42623; }
+
+.zero-px { padding-left: 0px; padding-right: 0px; }
+
+.general-info .form-group,
+.poi-info .form-group,
+.sc-info .form-group,
+.fo-info .form-group,
+.remarks-info .form-group,
+.survey-info .form-group,
+.approval-info .form-group,
+.applaw-info .form-group,
+.additional-info .form-group {
+    align-items: center;
+    display: flex;
+}
+
+.general-info .form-group label,
+.poi-info .form-group label,
+.sc-info .form-group label,
+.fo-info .form-group label,
+.remarks-info .form-group label,
+.survey-info .form-group label,
+.approval-info .form-group label,
+.applaw-info .form-group label,
+.additional-info .form-group label {
+    margin-bottom: unset;
+    text-align: right;
+}
+
+/* input[type="checkbox"][readonly], */
+ins.iCheck-helper {
+    pointer-events: none;
+}
+
+textarea#form_approval_remarks {
+    resize: vertical;
+    height: auto;
+}
+
+.sc-info .summary table th:first-child {
+    width: 300px;
+}
+
+.sc-info .summary table th:nth-child(2) {
+    min-width: 50px;
+}
+
+.sc-info .summary table th:nth-child(3) {
+    min-width: 150px;
+}
+
+
+.remarks-info ul.to_do p {
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.remarks-info ul.to_do div.icheckbox_flat-green {
+    margin: 0 10px 0 0;
+}
+
+#establishments-table tbody#establishments-list td {
+    max-width: 350px !important;
+}
+
+/* for Establishment Logs */
+ul.timeline {
+    list-style-type: none;
+    position: relative;
+    padding-left: 0px;
+}
+ul.timeline:before {
+    content: ' ';
+    background: #d4d9df;
+    display: inline-block;
+    position: absolute;
+    left: 5px;
+    width: 5px;
+    height: 100%;
+    z-index: 400;
+}
+ul.timeline li {
+    margin: 20px 0;
+    padding: 0 25px 10px;
+}
+ul.timeline li:before {
+    content: ' ';
+    background: #838383;
+    display: inline-block;
+    position: absolute;
+    border-radius: 50%;
+    border: 3px solid #d4d9df;
+    left: 0px;
+    top: 2px;
+    width: 15px;
+    height: 15px;
+    z-index: 400;
+}
+ul.timeline p {
+    margin: 0;
+    font-style: italic;
+}
+ul.timeline p:nth-child(1){
+    font-style: unset;
+    text-transform: capitalize;
+}
+
+textarea#establishment_form_remarks {
+    resize: vertical !important;
+}
+
+.poi-info .poi_verify_accuracy ul li {
+    padding-left: 3em;
+}
+
+.poi-info .icheckbox_flat-green,
+.poi-info .iradio_flat-green,
+.approval-info .icheckbox_flat-green,
+.approval-info .iradio_flat-green,
+.applaw-info .icheckbox_flat-green,
+.applaw-info .iradio_flat-green {
+    cursor: default;
+    margin-top: -3px;
+}
+
+.approval-info .badge-status.saved,
+.est-status.saved span { background: #589bea; }
+.approval-info .badge-status.pending,
+.est-status.pending span { background: #50c1cf; }
+.approval-info .badge-status.approved,
+.est-status.approved span { background: #34bea0; }
+.approval-info .badge-status.returned,
+.est-status.returned span { background: #feb019; }
+
+.logs-info .status-saved { color: #589bea; }
+.logs-info .status-pending { color: #50c1cf; }
+.logs-info .status-approved { color: #34bea0; }
+.logs-info .status-returned { color: #feb019; }
+
+.est-status span {
+    text-transform: capitalize;
+    color: #ffff;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.approval-info .badge-status,
+.applaw-info .badge-status {
+    text-transform: capitalize;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+.approval-info .list-group-item,
+.applaw-info .list-group-item {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.approval-info .all_laws,
+.applaw-info .all_laws {
+    display: inline-block;
+    padding: 10px;
+    margin: 0 auto;
+    text-align: center;
+    clear: left;
+}

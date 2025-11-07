@@ -1,0 +1,19 @@
+[
+    { "regCode":"13", "name": "NCR", "long": "National Capital Region", "key": "NCR", "cities": "16" },
+    { "regCode":"14", "name": "CAR", "long": "Cordillera Admininstrative Region", "key": "CAR",  "cities": "2" },
+    { "regCode":"01", "name": "Region I", "long": "Ilocos Region", "key": "I",  "cities": "9" },
+    { "regCode":"02", "name": "Region II", "long": "Cagayan Valley", "key": "II",  "cities": "4" },
+    { "regCode":"03", "name": "Region III", "long": "Central Luzon", "key": "III",  "cities": "14" },
+    { "regCode":"04", "name": "Region IV-A", "long": "CALABARZON", "key": "IV-A",  "cities": "20" },
+    { "regCode":"17", "name": "Region IV-B", "long": "MIMAROPA", "key": "IV-B",  "cities": "2" },
+    { "regCode":"05", "name": "Region V", "long": "Bicol Region", "key": "V",  "cities": "6" },
+    { "regCode":"06", "name": "Region VI", "long": "Western Visayas", "key": "VI",  "cities": "16" },
+    { "regCode":"07", "name": "Region VII", "long": "Central Visayas", "key": "VII",  "cities": "16" },
+    { "regCode":"08", "name": "Region VIII", "long": "Eastern Visayas", "key": "VIII",  "cities": "7" },
+    { "regCode":"19", "name": "Region IX", "long": "Zamboanga Peninsula", "key": "IX",  "cities": "5" },
+    { "regCode":"10", "name": "Region X", "long": "Northern Mindanao", "key": "X",  "cities": "9" },
+    { "regCode":"11", "name": "Region XI", "long": "Davao Region", "key": "XI",  "cities": "6" },
+    { "regCode":"12", "name": "Region XII", "long": "SOCCSKARGEN", "key": "XII",  "cities": "5" },
+    { "regCode":"16", "name": "Region XIII", "long": "Caraga", "key": "XIII",  "cities": "6" },
+    { "regCode":"15", "name": "ARMM", "long": "Autonomous Region in Muslim Mindanao", "key": "ARMM",  "cities": "6" }
+  ]
